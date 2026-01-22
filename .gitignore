@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# VS Code
+.vscode/
+.history/
+
+# Conda / venv
+.venv/
+env/
+ENV/
+*.conda
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+
+# Data (do not commit personal biometric data)
+data/**
+!data/.gitkeep
+
+# Models (download via scripts; keep placeholders only)
+models/**
+!models/.gitkeep
+
+# Large media / debug dumps
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.gif
+*.ppm
+*.raw
